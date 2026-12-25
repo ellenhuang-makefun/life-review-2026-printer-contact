@@ -1,7 +1,7 @@
-# Life Review 2026 — Printer Contact
+# Life Review 2026: Printer Contact
 
 [![make.fun](https://make.fun/badge/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd)
-[![rank](https://make.fun/badge/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd/ellenhuang-makefun/life-review-2026-printer-contact/rank.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd/leaderboard)
+[![rank](https://make.fun/badge/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd/ellenhuang-makefun/life-review-2026-printer-contact/rank.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd)
 [![reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd/ellenhuang-makefun/life-review-2026-printer-contact/reward.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd)
 
 Competition: https://make.fun/bounty/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd
